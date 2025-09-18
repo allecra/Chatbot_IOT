@@ -332,7 +332,7 @@ smart-assistant-chatbot/
 
 ### **👨‍💼 Business Professional**
 ```bash
-"Gọi điện cho khách hàng"          # Quick business calls
+"Gọi điện cho duvie"          # Quick business calls
 "Nhắn tin cho team: Meeting 3PM"   # Team communication
 "Mở calendar"                      # Schedule management
 ```
@@ -470,10 +470,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 📞 **Support & Contact**
 
-- **📧 Email**: your-email@example.com
-- **🐛 Issues**: [GitHub Issues](https://github.com/yourusername/smart-assistant-chatbot/issues)
-- **💬 Discussions**: [GitHub Discussions](https://github.com/yourusername/smart-assistant-chatbot/discussions)
-- **📖 Wiki**: [Project Wiki](https://github.com/yourusername/smart-assistant-chatbot/wiki)
+- **📧 Email**: allecra.ira@gmail.com
 
 ## 🙏 **Acknowledgments**
 
@@ -491,7 +488,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 <div align="center">
 
-**Made with ❤️ by [Your Name]**
+**Made with ❤️ by Tamtam**
 
 **🌟 If this project helps you, please give it a star! 🌟**
 
